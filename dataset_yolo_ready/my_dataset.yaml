@@ -1,0 +1,8 @@
+names:
+- pipe_joint
+- joint_line
+nc: 2
+path: dataset_yolo_ready\my_dataset
+test: images\test
+train: images\train
+val: images\val

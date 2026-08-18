@@ -1,0 +1,1 @@
+ffmpeg -i video.mp4 -vf 'lenscorrection=cx=0.5:cy=0.5:k1=-0.26:k2=0.06, rotate=-3.6*PI/180' video_repaired.mp4
